@@ -121,7 +121,7 @@ if 'REMOTE_PORT' in environ: port = environ['REMOTE_PORT']
 else: port = ''
 if 'HTTP_USER_AGENT' in environ: agent = environ['HTTP_USER_AGENT']
 else: agent = ''
-if adrIp not in ('127.0.0.1', '80.67.190.221'):
+if adrIp.strip() not in ('127.0.0.1', '80.67.190.221'):
     with open(fichierTrace, 'a') as trace:
         trace.write(f'{timbreDeTemps} | {adrIp} | {port} | {agent} | {clefNum} / {racineFichiers} | {texte}\n')
         
