@@ -137,7 +137,7 @@ class Sp7Cryption:
         phraseEjtiqueteje = []
         #####
         # 1) sejpare tous les mots du texte par espaces, points et apostrophes, pas les tirets
-        mots = re.split("\s+|\"|,", phrase2)
+        mots = re.split(r"\s+|\"|,", phrase2)
         indexDansPhrase = 0
         for mot in mots:
             mot = mot.strip()
